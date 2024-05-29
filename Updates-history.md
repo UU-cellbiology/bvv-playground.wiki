@@ -7,4 +7,20 @@
 
 ## 0.1.4
 
-- moved project from GitHub packages to scijava maven repository;
+- moved the project final jar from GitHub packages to scijava maven repository;
+
+## 0.1.3
+
+- renamed all "crop" appearances to "clip" (in text and methods), since it makes more sense.
+
+## 0.1.2
+
+- added "crop transform" option to the ConverterSetup.
+
+## 0.1.1
+
+- fixed the background of the slider and slider's track visibility.
+
+## 0.1.0
+
+- update to bvv 0.3.3 and pom 36.0.0;
