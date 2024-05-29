@@ -1,3 +1,7 @@
+## 0.2.1
+
+- fixed LUT gamma update in the shaders;
+
 ## 0.2.0
 
 - implemented LUTs as textures;
